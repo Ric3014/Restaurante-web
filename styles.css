@@ -1,0 +1,144 @@
+/* RESET BÁSICO Y FUENTE GLOBAL */
+body {
+    font-family: Arial, sans-serif;
+    /* Puedes cambiar la fuente después */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    /* Fondo gris claro */
+    color: #333;
+    /* Color de texto oscuro */
+}
+
+/* 1. ENCABEZADO (HEADER) */
+header {
+    background-color: #AA4A44;
+    /* Un color de restaurante (Terracota) */
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    /* Mueve el logo a la izquierda y la navegación a la derecha */
+    align-items: center;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+nav ul {
+    list-style: none;
+    /* Quitamos las viñetas */
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    /* Quitamos el subrayado */
+    padding: 0.5rem 1rem;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #8C3E3A;
+    /* Cambio de color al pasar el mouse */
+    border-radius: 5px;
+}
+
+
+/* 2. SECCIÓN HERO (Principal) */
+.hero {
+    background-color: #E6E6E6;
+    /* Fondo más claro para la primera sección */
+    color: #333;
+    text-align: center;
+    padding: 4rem 2rem;
+    /* Necesitarías una imagen de fondo aquí si quieres un diseño más profesional */
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.btn-reserva {
+    display: inline-block;
+    background-color: #AA4A44;
+    color: white;
+    text-decoration: none;
+    padding: 0.8rem 1.5rem;
+    margin-top: 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-reserva:hover {
+    background-color: #8C3E3A;
+}
+
+/* 3. SECCIONES GENERALES */
+section {
+    padding: 3rem 5%;
+    /* Relleno superior e inferior para todas las secciones */
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    border-bottom: 3px solid #AA4A44;
+    /* Línea de decoración */
+    display: inline-block;
+    padding-bottom: 0.5rem;
+}
+
+/* 4. SECCIÓN MENÚ */
+.menu {
+    background-color: white;
+}
+
+.plato {
+    border: 1px solid #ddd;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f9f9f9;
+}
+
+.plato h3 {
+    margin-top: 0;
+    color: #AA4A44;
+}
+
+.plato p {
+    flex-grow: 1;
+    /* Permite que la descripción ocupe el espacio */
+    padding-right: 1rem;
+}
+
+.precio {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #555;
+    white-space: nowrap;
+    /* Evita que el precio se rompa en dos líneas */
+}
+
+/* 5. PIE DE PÁGINA (FOOTER) */
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 1rem 0;
+    font-size: 0.9rem;
+}
